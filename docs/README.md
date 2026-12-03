@@ -22,6 +22,12 @@
 | [API.md](API.md) | The local web API. |
 | [adr/0001-web-ui.md](adr/0001-web-ui.md) | Why the web UI is a small local site beside the terminal. |
 
+## About the project
+
+| Doc | What it is for |
+|---|---|
+| [independent-report-study-csci.6996.44048.2026.fall.md](independent-report-study-csci.6996.44048.2026.fall.md) | Independent study report (CSCI 6996, Fall 2026): how cappv1 started, the approach, experiments and results. |
+
 ## Elsewhere in the repository
 
 [Example deck](../examples/README.md), [changelog](../CHANGELOG.md), [contributing](../CONTRIBUTING.md), [security policy](../SECURITY.md) and [license](../LICENSE).
